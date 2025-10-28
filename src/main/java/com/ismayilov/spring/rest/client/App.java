@@ -32,8 +32,7 @@ public class App {
 //        communication.saveEmployee(employeeDTO);
 
         //* Delete
-        communication.deleteEmployee(210);
-
+//        communication.deleteEmployee(210);
 
         context.close();
     }
